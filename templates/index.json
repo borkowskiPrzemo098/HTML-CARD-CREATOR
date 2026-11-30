@@ -2530,5 +2530,92 @@
       ],
       "blockIdSeq": 20
     }
+  },
+  {
+    "id": "tpl_mx3gujuslkkv4p",
+    "name": "Winter Wonderland - moneta miedź 3 oz 2026",
+    "savedAt": "2026-11-30T16:12:04.996Z",
+    "tplId": "dlugi",
+    "state": {
+      "tplId": "dlugi",
+      "values": {
+        "eyebrow1": "winter wonderland",
+        "heading1": "Magia zimowej krainy",
+        "subheading1": "",
+        "desc1": "Magiczny wieczór w zimowej krainie czarów został ukazany z niezwykłą dbałością o szczegóły: ośnieżone sosny, przytulna drewniana chata w blasku pełni księżyca oraz dumny jeleń stojący nad lśniącym strumieniem. Kolekcjonerską monetę  wybito w 3 uncjach czystej miedzi próby 999, a jej imponująca średnica wynosi aż 55 mm. Charakterystyczne, antyczne wykończenie (Antique Finish) podkreśla głębię reliefu oraz kontrasty, nadając kompozycji baśniowy, nastrojowy charakter.\n\nNakład ograniczony do zaledwie 2026 sztuk sprawia, że każdy egzemplarz emisji to wyjątkowa ozdoba świąteczna lub wyrafinowany prezent o trwałej wartości kolekcjonerskiej.",
+        "pack_title": "Oprawa godna kolekcjonera",
+        "pack_p1": "Elegancka kasetka kolekcjonerska i certyfikat autentyczności",
+        "pack_p2": "",
+        "eyebrow2": "",
+        "heading2": "",
+        "desc2": ""
+      },
+      "removed": [],
+      "customBlocks": [
+        {
+          "id": 20,
+          "type": "text",
+          "values": {
+            "eyebrow": "Ikoniczne Monety – Reinterpretacja · 2025",
+            "heading": "Święty Jerzy i Smok",
+            "body": "Spektakularna miedziana moneta to współczesna odsłona jednej z najbardziej rozpoznawalnych scen w historii sztuki medalierskiej — Świętego Jerzego na koniu, przebijającego smoka opuszczoną włócznią. Wysoki relief i lustrzane wykończenie prooflike nadają kompozycji wyjątkową głębię, a ciepły, szlachetny odcień miedzi doskonale eksponuje każdy detal motywu."
+          }
+        },
+        {
+          "id": 19,
+          "type": "stats",
+          "values": {
+            "s1_num": "1",
+            "s1_unit": "1",
+            "s1_label": "Test",
+            "s2_num": "1",
+            "s2_unit": "1",
+            "s2_label": "Test",
+            "s3_num": "1",
+            "s3_unit": "1",
+            "s3_label": "Test ",
+            "s4_num": "1",
+            "s4_unit": "1",
+            "s4_label": "Test"
+          }
+        },
+        {
+          "id": 16,
+          "type": "gallery2",
+          "values": {
+            "eyebrow": "Detal",
+            "heading": "Awers i rewers",
+            "sub": "Najedź kursorem, by zobaczyć więcej.",
+            "t1_title": "Awers — Karol III",
+            "t1_desc": "Podobizna króla Karola III, napisy REPUBLIC OF GHANA, CHARLES III, 5 CEDIS 2025, otoczone 208 perełkami symbolizującymi lata od 1817 roku do 2025",
+            "t2_title": "Rewers — Święty Jerzy i Smok",
+            "t2_desc": "Wysoki relief, wykończenie prooflike, dynamiczna scena walki, emblemat nawiązujący do monety z 1817 roku, oznaczenie 999 5 oz Cu oraz rok emisji 2025"
+          }
+        },
+        {
+          "id": 17,
+          "type": "packaging",
+          "values": {
+            "eyebrow": "Prezentacja",
+            "title": "Od Złotego Suwerena do współczesnej reinterpretacji",
+            "p1": "Słynna złota moneta typu Suweren, ozdobiona ikonicznym projektem Benedetto Pistrucciego przedstawiającym św. Jerzego w walce ze smokiem, zadebiutowała w 1817 roku za panowania króla Jerzego III — z charakterystycznym złamanym drzewcem włóczni.",
+            "p2": "Emisja 2025 w miedzi stanowi część serii Coin Icons Reimagined, prezentującej współczesne interpretacje najbardziej kultowych motywów światowej numizmatyki. Każdy egzemplarz spoczywa w eleganckiej kasetce kolekcjonerskiej wraz z certyfikatem autentyczności."
+          }
+        },
+        {
+          "id": 18,
+          "type": "trust",
+          "values": {
+            "t1_t": "Certyfikat autentyczności",
+            "t1_d": "Każdy egzemplarz posiada indywidualny certyfikat autentyczności.",
+            "t2_t": "Elegancka kasetka",
+            "t2_d": "Moneta spoczywa w kolekcjonerskiej kasetce, gotowej do prezentacji i długotrwałego przechowywania.",
+            "t3_t": "Ścisła limitacja",
+            "t3_d": "Światowy nakład ograniczony jest do zaledwie 1 500 egzemplarzy."
+          }
+        }
+      ],
+      "blockIdSeq": 20
+    }
   }
 ]
