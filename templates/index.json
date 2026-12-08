@@ -2530,5 +2530,29 @@
       ],
       "blockIdSeq": 20
     }
+  },
+  {
+    "id": "tpl_mxewh2xdytj3b3",
+    "name": "Stworzenie Adama - Kaplica Sykstyńska 2026",
+    "savedAt": "2026-12-08T16:14:58.321Z",
+    "tplId": "dlugi",
+    "state": {
+      "tplId": "dlugi",
+      "values": {
+        "eyebrow1": "SKLEPIENIE KAPLICY SYKSTYŃSKIEJ",
+        "heading1": "Stworzenie Adama utrwalone w złocie",
+        "subheading1": "Rozsławiony fresk Michała Anioła w finezyjnej odsłonie numizmatycznej",
+        "desc1": "Freski na sklepieniu Kaplicy Sykstyńskiej zostały namalowane przez Michała Anioła w latach 1508–1512 na zlecenie papieża Juliusza II. Złota emisja kolekcjonerska „Stworzenie Adama” odwzorowuje najsłynniejszy spośród tematów zaczerpniętych z Księgi Rodzaju, zdobiących środkowy pas sklepienia okazałej watykańskiej sali.\n\nPrzedstawione na monecie niemal dotykające się dłonie to centralny motyw tej sceny. Oto tchnienie życia przeskakuje z palca Boga na palec pierwszego człowieka, aby obdarzyć go boską iskrą duszy. Ten rozpoznawalny gest stał się ikoną współczesnej popkultury i jednym z najczęściej powielanych obrazów o treści religijnej na świecie.\n",
+        "pack_title": "Oprawa godna kolekcjonera",
+        "pack_p1": "Finezyjny numizmat łączy piękno szlachetnego metalu, ponadczasową symbolikę słynnego arcydzieła Michała Anioła oraz elegancję wyjątkowego upominku. Każdy egzemplarz emisji umieszczony jest w specjalnej kapsule ochronnej i spoczywa w eleganckim etui wraz z certyfikatem autentyczności.",
+        "pack_p2": "",
+        "eyebrow2": "",
+        "heading2": "",
+        "desc2": ""
+      },
+      "removed": [],
+      "customBlocks": [],
+      "blockIdSeq": 1
+    }
   }
 ]
