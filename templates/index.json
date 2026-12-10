@@ -2616,69 +2616,6 @@
     }
   },
   {
-    "id": "tpl_mxhnslko4hmf9y",
-    "name": "Gustav Klimt -  ADELE BLOCH BAUER",
-    "savedAt": "2026-12-10T14:35:17.688Z",
-    "tplId": "wlasny",
-    "state": {
-      "tplId": "wlasny",
-      "values": {},
-      "removed": [],
-      "customBlocks": [
-        {
-          "id": 5,
-          "type": "text",
-          "values": {
-            "eyebrow": "Mistrzowie Malarstwa",
-            "heading": "Gustav Klimt - Złota Adela",
-            "body": "**Gustav Klimt (1862–1918)** – mistrz kobiecego portretu i jeden z najwybitniejszych artystów przełomu XIX i XX wieku – uczynił złoto jednym ze znaków rozpoznawczych swojego malarstwa. Szczególnym świadectwem jego kunsztu jest portret **Adeli Bloch-Bauer**, znany jako **„Złota Adela”** – arcydzieło, którego artystyczna sława splata się z burzliwą historią XX wieku."
-          }
-        },
-        {
-          "id": 8,
-          "type": "text",
-          "values": {
-            "eyebrow": "Adele Bloch-Bauer I – Złota Adela (1907)",
-            "heading": "Ikona piękna i splendoru wiedeńskiej secesji",
-            "body": "Olśniewający portret żony wiedeńskiego przemysłowca Ferdinanda Bloch-Bauera, wykonany z wykorzystaniem farb olejnych, złota i srebra, należy do najwybitniejszych osiągnięć „złotego okresu” Klimta. Zagrabione przez nazistów dzieło zostało po wieloletniej batalii prawnej odzyskane przez prawowitych spadkobierców w 2006 roku. Obecnie stanowi ozdobę nowojorskiej Neue Galerie."
-          }
-        },
-        {
-          "id": 15,
-          "type": "header",
-          "values": {
-            "eyebrow": "MONETA",
-            "heading": "",
-            "subhead": "Moneta została wybita z niezwykłą precyzją w czystym złocie próby 999. Złoto, które nadało pierwowzorowi kultowy status, stało się również tworzywem poświęconego mu numizmatu."
-          }
-        },
-        {
-          "id": 12,
-          "type": "packaging",
-          "values": {
-            "eyebrow": "PREZENTACJA",
-            "title": "Oprawa godna kolekcjonera",
-            "p1": "Złota moneta spoczywa **w eleganckiej kasetce kolekcjonerskiej** stworzonej z myślą o gustownej ekspozycji oraz długotrwałym przechowywaniu. Numizmat został zabezpieczony **w specjalnej kapsule ochronnej** i towarzyszy mu **certyfikat autentyczności**.",
-            "p2": ""
-          }
-        },
-        {
-          "id": 14,
-          "type": "trust",
-          "values": {
-            "t1_t": "CERTYFIKAT",
-            "t1_d": "",
-            "t2_t": "PUDEŁKO",
-            "t2_d": "",
-            "t3_t": "LIMITACJA",
-            "t3_d": ""
-          }
-        }
-      ],
-      "blockIdSeq": 16
-    }
-  },
-  {
     "id": "tpl_mxhnxoqm56efkl",
     "name": "Gustav Klimt - ADELE BLOCH BAUER / ZŁOTA ADELA",
     "savedAt": "2026-12-10T14:39:15.070Z",
