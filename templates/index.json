@@ -2764,5 +2764,29 @@
       "customBlocks": [],
       "blockIdSeq": 1
     }
+  },
+  {
+    "id": "tpl_mxixybc0ivtjif",
+    "name": "Kaplica Sykstyńska - Stworzenie Ewy",
+    "savedAt": "2026-12-11T12:07:26.688Z",
+    "tplId": "dlugi",
+    "state": {
+      "tplId": "dlugi",
+      "values": {
+        "eyebrow1": "SKLEPIENIE KAPLICY SYKSTYŃSKIEJ",
+        "heading1": "Stworzenie Ewy utrwalone w złocie",
+        "subheading1": "Słynny fresk Michała Anioła w finezyjnej odsłonie numizmatycznej",
+        "desc1": "„Stworzenie Ewy” to fresk autorstwa Michała Anioła namalowany około 1511 roku na sklepieniu Kaplicy Sykstyńskiej w Watykanie. Dzieło stanowi centralną scenę w cyklu malowideł przedstawiających historie z Księgi Rodzaju.  Znajduje się ono dokładnie na środku sklepienia, sąsiadując ze słynniejszym „Stworzeniem Adama”.\n\nOdwzorowana na **złotej monecie** scena ukazuje biblijny moment powołania do życia **pierwszej kobiety** z żebra pogrążonego w głębokim śnie Adama. Po prawej stronie stoi majestatyczny Bóg Ojciec unoszący prawą rękę w geście stwórczym.\n",
+        "pack_title": "Oprawa godna kolekcjonera",
+        "pack_p1": "Finezyjny numizmat łączy piękno szlachetnego metalu, ponadczasową symbolikę słynnego arcydzieła Michała Anioła oraz elegancję wyjątkowego upominku. Każdy egzemplarz emisji umieszczony jest w specjalnej kapsule ochronnej i spoczywa w eleganckim etui wraz z certyfikatem autentyczności.",
+        "pack_p2": "",
+        "eyebrow2": "",
+        "heading2": "",
+        "desc2": ""
+      },
+      "removed": [],
+      "customBlocks": [],
+      "blockIdSeq": 1
+    }
   }
 ]
