@@ -2682,66 +2682,6 @@
     }
   },
   {
-    "id": "tpl_mxixc5038j4acf",
-    "name": "Gustav Klimt - POCAŁUNEK",
-    "savedAt": "2026-12-11T11:50:12.051Z",
-    "tplId": "wlasny",
-    "state": {
-      "tplId": "wlasny",
-      "values": {},
-      "removed": [],
-      "customBlocks": [
-        {
-          "id": 16,
-          "type": "header",
-          "values": {
-            "eyebrow": "",
-            "heading": "",
-            "subhead": "**Moneta dostępna jedynie w Zestawie - SPRAWDŹ**"
-          }
-        },
-        {
-          "id": 5,
-          "type": "text",
-          "values": {
-            "eyebrow": "Mistrzowie Malarstwa",
-            "heading": "Gustav Klimt - Pocałunek",
-            "body": "**Gustav Klimt (1862–1918)** – wybitny austriacki malarz, współtwórca wiedeńskiej secesji i jeden z najbardziej fascynujących artystów przełomu XIX i XX wieku – stworzył niepowtarzalny styl, w którym **bogactwo ornamentów, subtelna zmysłowość i głęboka symbolika splatają się z blaskiem złota**. Najpełniejszym wyrazem tej artystycznej wizji jest **„Pocałunek” (1907–1909)– jedno z najbardziej rozpoznawalnych dzieł światowego malarstwa**."
-          }
-        },
-        {
-          "id": 8,
-          "type": "text",
-          "values": {
-            "eyebrow": "ORYGINAŁ",
-            "heading": "Miłość uwieczniona w złocie",
-            "body": "Najsłynniejsze arcydzieło Gustava Klimta, będące kwintesencją jego „złotego okresu” powstało na płótnie o wymiarach 180 × 180 cm, z wykorzystaniem m.in. płatków złota i srebra. Para kochanków, ukazana w czułym objęciu na ukwieconej łące, stanowi **ponadczasową metaforę miłości i bliskości**. Według jednej z popularnych interpretacji artysta uwiecznił w ten sposób siebie i Emilie Flöge, swoją wieloletnią towarzyszkę życia i muzę. Oryginał jest perłą kolekcji wiedeńskiego muzeum Belvedere."
-          }
-        },
-        {
-          "id": 15,
-          "type": "header",
-          "values": {
-            "eyebrow": "MONETA",
-            "heading": "",
-            "subhead": "Moneta została wybita z niezwykłą precyzją **w czystym złocie próby 999**. Utrwalone w szlachetnym kruszcu arcydzieło stanowi wyjątkowe **połączenie kunsztu menniczego, piękna sztuki i ponadczasowej symboliki miłości** – jest również wyszukanym upominkiem dla bliskiej osoby."
-          }
-        },
-        {
-          "id": 12,
-          "type": "packaging",
-          "values": {
-            "eyebrow": "Uwaga",
-            "title": "Moneta dostępna jedynie w zestawie - SPRAWDŹ",
-            "p1": "",
-            "p2": ""
-          }
-        }
-      ],
-      "blockIdSeq": 17
-    }
-  },
-  {
     "id": "tpl_mxixnh0kdp31da",
     "name": "Gustav Klimt - P",
     "savedAt": "2026-12-11T11:59:00.836Z",
