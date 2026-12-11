@@ -2764,5 +2764,56 @@
       "customBlocks": [],
       "blockIdSeq": 1
     }
+  },
+  {
+    "id": "tpl_mxjb2b88xm49cc",
+    "name": "Gustav Klimt - DRZEWO ŻYCIA",
+    "savedAt": "2026-12-11T18:14:28.184Z",
+    "tplId": "wlasny",
+    "state": {
+      "tplId": "wlasny",
+      "values": {},
+      "removed": [],
+      "customBlocks": [
+        {
+          "id": 5,
+          "type": "text",
+          "values": {
+            "eyebrow": "Mistrzowie Malarstwa",
+            "heading": "Gustav Klimt – Drzewo Życia",
+            "body": "**Gustav Klimt (1862–1918)** – wybitny austriacki malarz i współtwórca wiedeńskiej secesji – łączył w swojej twórczości malarstwo ze sztuką dekoracyjną, nadając ornamentom głębokie znaczenie metaforyczne. Jednym z najbardziej rozpoznawalnych motywów jego dorobku jest „Drzewo życia” (1910-1911), którego **złote, spiralnie wijące się gałęzie przywołują odwieczne pytania o naturę ludzkiego istnienia**."
+          }
+        },
+        {
+          "id": 8,
+          "type": "text",
+          "values": {
+            "eyebrow": "DRZEWO ŻYCIA (1910–1911) ",
+            "heading": "Ponadczasowy symbol życia i wieczności",
+            "body": "Charakterystyczne drzewo stanowi centralny motyw monumentalnego fryzu mozaikowego, zaprojektowanego przez Klimta do jadalni Pałacu Stoclet w Brukseli. Kompozycja nawiązuje do **uniwersalnej symboliki życia, odrodzenia i wieczności**, a jej dekoracyjność odzwierciedla fascynację artysty sztuką bizantyjską. Oryginalne projekty wykonawcze Klimta znajdują się w zbiorach wiedeńskiego Muzeum Sztuki Stosowanej (MAK)."
+          }
+        },
+        {
+          "id": 15,
+          "type": "header",
+          "values": {
+            "eyebrow": "MONETA",
+            "heading": "",
+            "subhead": "Monetę wybito z niezwykłą precyzją **w złocie próby 999**. Połączenie szlachetnego kruszcu z ponadczasową wymową drzewa życia czyni ją nie tylko atrakcyjnym numizmatem kolekcjonerskim, lecz także **pełnym znaczenia upominkiem**."
+          }
+        },
+        {
+          "id": 12,
+          "type": "packaging",
+          "values": {
+            "eyebrow": "PREZENTACJA",
+            "title": "Oprawa godna kolekcjonera",
+            "p1": "Złota moneta spoczywa **w eleganckiej kasetce kolekcjonerskiej** stworzonej z myślą o gustownej ekspozycji oraz długotrwałym przechowywaniu. Każdy egzemplarz emisji został zabezpieczony **w specjalnej kapsule ochronnej** i towarzyszy mu **certyfikat autentyczności**.",
+            "p2": ""
+          }
+        }
+      ],
+      "blockIdSeq": 16
+    }
   }
 ]
