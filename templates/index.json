@@ -2701,5 +2701,56 @@
       "customBlocks": [],
       "blockIdSeq": 1
     }
+  },
+  {
+    "id": "tpl_mxiv7c8fvzdazx",
+    "name": "Gustav Klimt - Hygieia",
+    "savedAt": "2026-12-11T10:50:28.911Z",
+    "tplId": "wlasny",
+    "state": {
+      "tplId": "wlasny",
+      "values": {},
+      "removed": [],
+      "customBlocks": [
+        {
+          "id": 5,
+          "type": "text",
+          "values": {
+            "eyebrow": "Mistrzowie Malarstwa",
+            "heading": "Gustav Klimt – Hygieia",
+            "body": "**Gustav Klimt (1862–1918)** – wybitny austriacki malarz i współtwórca wiedeńskiej secesji – często czerpał inspiracje z mitologii antycznej, nadając jej postaciom uniwersalny, ponadczasowy wymiar. Jednym z najbardziej sugestywnych przykładów tej twórczości jest **postać Hygiei, greckiej bogini zdrowia, pochodząca z bezpowrotnie utraconego arcydzieła „Medycyna”**."
+          }
+        },
+        {
+          "id": 8,
+          "type": "text",
+          "values": {
+            "eyebrow": "HYGIEIA (1900–1907) ",
+            "heading": "Piękno sztuki i odwieczna symbolika zdrowia",
+            "body": "Wizerunek greckiej bogini zdrowia, córki Asklepiosa (Eskulapa) – ukazanej z czarą i oplatającym jej ramię wężem Eskulapa – stanowił **fragment monumentalnego dzieła „Medycyna”** (1900-1907). Obraz olejny na płótnie o wymiarach około 4 × 3 m powstał z myślą o dekoracji sklepienia auli Uniwersytetu Wiedeńskiego. Kompozycja wzbudziła jednak liczne kontrowersje i nigdy nie została umieszczona w miejscu swojego pierwotnego przeznaczenia. W 1945 roku spłonęła w pożarze zamku Immendorf w Austrii. **Wyobrażenie Hygiei jest jedynym fragmentem tego dzieła, którego oryginalną kolorystykę znamy dzięki zachowanej barwnej reprodukcji**."
+          }
+        },
+        {
+          "id": 15,
+          "type": "header",
+          "values": {
+            "eyebrow": "MONETA",
+            "heading": "",
+            "subhead": "Monetę wybito z niezwykłą precyzją **w złocie próby 999**. Odwzorowany na rewersie wizerunek bogini zdrowia przywołuje pamięć o utraconym arcydziele Klimta, a dzięki swojej symbolice sprawia, że finezyjny numizmat stanowi również **wyjątkowy upominek dla osób związanych z medycyną i farmacją**."
+          }
+        },
+        {
+          "id": 12,
+          "type": "packaging",
+          "values": {
+            "eyebrow": "PREZENTACJA",
+            "title": "Oprawa godna kolekcjonera",
+            "p1": "Złota moneta spoczywa **w eleganckiej kasetce kolekcjonerskiej** stworzonej z myślą o gustownej ekspozycji oraz długotrwałym przechowywaniu. Każdy egzemplarz emisji został zabezpieczony **w specjalnej kapsule ochronnej** i towarzyszy mu **certyfikat autentyczności**.",
+            "p2": ""
+          }
+        }
+      ],
+      "blockIdSeq": 16
+    }
   }
 ]
