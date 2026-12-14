@@ -2815,5 +2815,56 @@
       ],
       "blockIdSeq": 16
     }
+  },
+  {
+    "id": "tpl_mxn597r830d42q",
+    "name": "Gustav Klimt - JUDYTA I",
+    "savedAt": "2026-12-14T10:42:57.284Z",
+    "tplId": "wlasny",
+    "state": {
+      "tplId": "wlasny",
+      "values": {},
+      "removed": [],
+      "customBlocks": [
+        {
+          "id": 5,
+          "type": "text",
+          "values": {
+            "eyebrow": "Mistrzowie Malarstwa",
+            "heading": "Gustav Klimt – Judyta",
+            "body": "**Gustav Klimt (1862–1918)** – jeden z najwybitniejszych przedstawicieli wiedeńskiej secesji – chętnie sięgał po motywy biblijne i mitologiczne, nadając im nowoczesny, pełen symboliki wymiar. Jednym z najbardziej wyrazistych przykładów tej fascynacji jest **„Judyta I”, w której piękno i zmysłowość kobiety splatają się z jej siłą i odwagą**."
+          }
+        },
+        {
+          "id": 8,
+          "type": "text",
+          "values": {
+            "eyebrow": "JUDYTA I (1901) ",
+            "heading": "Siła kobiecości w blasku złota",
+            "body": "Dzieło **Judyta I** (1901) przedstawia biblijną bohaterkę, która ocaliła swój lud, pokonując asyryjskiego wodza Holofernesa. Klimt nadał jej postaci atrakcyjny i jednocześnie symboliczny charakter femme fatale, wykorzystując farby olejne oraz płatki złota. Ozdobną ramę obrazu wykonał według projektu artysty jego brat, Georg Klimt."
+          }
+        },
+        {
+          "id": 15,
+          "type": "header",
+          "values": {
+            "eyebrow": "MONETA",
+            "heading": "",
+            "subhead": "Moneta została wybita z niezwykłą precyzją **w złocie próby 999**. Szlachetny kruszec doskonale współgra z charakterem pierwowzoru, podkreślając jego dekoracyjność oraz odzwierciedlenie kobiecej siły i niezależności."
+          }
+        },
+        {
+          "id": 12,
+          "type": "packaging",
+          "values": {
+            "eyebrow": "PREZENTACJA",
+            "title": "Oprawa godna kolekcjonera",
+            "p1": "Złota moneta spoczywa **w eleganckiej kasetce kolekcjonerskiej** stworzonej z myślą o gustownej ekspozycji oraz długotrwałym przechowywaniu. Każdy egzemplarz emisji został zabezpieczony **w specjalnej kapsule ochronnej** i towarzyszy mu **certyfikat autentyczności**.",
+            "p2": ""
+          }
+        }
+      ],
+      "blockIdSeq": 16
+    }
   }
 ]
