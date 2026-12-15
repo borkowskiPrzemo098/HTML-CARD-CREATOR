@@ -2866,5 +2866,56 @@
       ],
       "blockIdSeq": 16
     }
+  },
+  {
+    "id": "tpl_mxokm9f62f5ps7",
+    "name": "Gustav Klimt - JABŁOŃ 💛",
+    "savedAt": "2026-12-15T10:40:46.386Z",
+    "tplId": "wlasny",
+    "state": {
+      "tplId": "wlasny",
+      "values": {},
+      "removed": [],
+      "customBlocks": [
+        {
+          "id": 5,
+          "type": "text",
+          "values": {
+            "eyebrow": "Mistrzowie Malarstwa",
+            "heading": "Gustav Klimt - Jabłoń I",
+            "body": "**Gustav Klimt (1862–1918)** – wybitny austriacki malarz, kojarzony przede wszystkim z bogato zdobionymi portretami – odnajdywał inspirację również w świecie przyrody. W swoich pejzażach podkreślał dekoracyjność roślinności, przekształcając kwiaty, liście i drzewa w misterne struktury przypominające barwne mozaiki."
+          }
+        },
+        {
+          "id": 8,
+          "type": "text",
+          "values": {
+            "eyebrow": "JABŁOŃ I (ok. 1912)",
+            "heading": "Natura zamieniona w poezję malarstwa",
+            "body": "Obraz ukazujący samotną jabłoń pośród bujnej roślinności i ukwieconej łąki jest wyrazem głębokiej wrażliwości Klimta na piękno natury. Drobne, mozaikowe plamy barwne oraz bogactwo roślinnych detali nadają kompozycji niemal ornamentalny charakter, **zacierając granicę pomiędzy malarstwem krajobrazowym a sztuką dekoracyjną**. Oryginał znajduje się w kolekcji prywatnej."
+          }
+        },
+        {
+          "id": 15,
+          "type": "header",
+          "values": {
+            "eyebrow": "MONETA",
+            "heading": "",
+            "subhead": "Monetę wybito z niezwykłą precyzją **w złocie próby 999**. Utrwalone w szlachetnym kruszcu dzieło stanowi subtelny **hołd dla majestatu natury, jej harmonii i nieustannie odradzającego się życia**."
+          }
+        },
+        {
+          "id": 12,
+          "type": "packaging",
+          "values": {
+            "eyebrow": "PREZENTACJA",
+            "title": "Oprawa godna kolekcjonera",
+            "p1": "Złota moneta spoczywa **w eleganckiej kasetce kolekcjonerskiej** stworzonej z myślą o gustownej ekspozycji oraz długotrwałym przechowywaniu. Każdy egzemplarz emisji został zabezpieczony **w specjalnej kapsule ochronnej** i towarzyszy mu **certyfikat autentyczności**.",
+            "p2": ""
+          }
+        }
+      ],
+      "blockIdSeq": 16
+    }
   }
 ]
