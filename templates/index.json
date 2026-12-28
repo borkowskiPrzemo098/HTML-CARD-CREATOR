@@ -2893,5 +2893,75 @@
       ],
       "blockIdSeq": 16
     }
+  },
+  {
+    "id": "tpl_my7ahf5eqdhs65",
+    "name": "Amerykański Orzeł – Jubileusz 40-lecia – moneta z miedzi 5 uncji 2026",
+    "savedAt": "2026-12-28T13:04:41.714Z",
+    "tplId": "wlasny",
+    "state": {
+      "tplId": "wlasny",
+      "values": {},
+      "removed": [],
+      "customBlocks": [
+        {
+          "id": 1,
+          "type": "header",
+          "values": {
+            "eyebrow": "AMERYKAŃSKI ORZEŁ – 40 LAT ",
+            "heading": "Jubileuszowy  moneta z czystej miedzi",
+            "subhead": "**40 lat ikony amerykańskiej numizmatyki – wydanie kolekcjonerskie**"
+          }
+        },
+        {
+          "id": 5,
+          "type": "text",
+          "values": {
+            "eyebrow": "",
+            "heading": "",
+            "body": "Miedziana moneta **Amerykański Orzeł – Jubileusz 40-lecia** (American Eagle 40 Years) upamiętnia 40. rocznicę pojawienia się jednej z najbardziej rozpoznawalnych serii monet Stanów Zjednoczonych.  Kolekcjonerska edycja z 2026 roku ukazuje **bielika amerykańskiego** – ptaka, który od ponad dwóch stuleci zajmuje szczególne miejsce w dziejach i symbolice Stanów Zjednoczonych."
+          }
+        },
+        {
+          "id": 6,
+          "type": "text",
+          "values": {
+            "eyebrow": "HISTORIA",
+            "heading": "Bielik – symbol wolności i siły",
+            "body": "Bielik amerykański od początków istnienia USA kojarzony jest z wolnością, siłą i niezależnością. Dnia 20 czerwca 1782 roku przedstawiciele trzynastu amerykańskich stanów przyjęli Wielką Pieczęć Stanów Zjednoczonych, na której znalazł się wizerunek tego króla przestworzy. Odtąd jego sylwetka pojawiała się na dokumentach państwowych, monetach i innych oficjalnych znakach, stając się jednym z głównych wyróżników amerykańskiej tożsamości. Co ciekawe, dopiero w **2024 roku** bielik został formalnie ustanowiony **narodowym ptakiem Stanów Zjednoczonych**."
+          }
+        },
+        {
+          "id": 8,
+          "type": "packaging",
+          "values": {
+            "eyebrow": "PROJEKT",
+            "title": "American Eagle – 40 Years",
+            "p1": "**Rewers** jubileuszowej miedzianej monety ukazuje kultowego ptaka w dynamicznym ujęciu: z rozpostartymi skrzydłami, trzymającego gałązkę oliwną, lądującego w gnieździe, w którym czekają młode. Promienie słońca, rozłożyste gałęzie i sylwetki piskląt schronionych pod skrzydłem matki tworzą kompozycję odwołującą się do **siły**, **ciągłości** i **troski o przyszłe pokolenia**. \n\nDaty **1986–2026** wyznaczają **cztery dekady historii serii American Eagle**. W 1986 roku U.S. Mint rozpoczęła emisję pierwszych monet z motywem orła bielika – wybitych w złocie i srebrze, przeznaczonych przede wszystkim dla inwestorów. Z czasem cykl ten został rozszerzony o kolejne warianty i stał się jednym z najpopularniejszych na świecie programów emisyjnych Mennicy Amerykańskiej.\n\n**Motyw rewersu** rocznicowej edycji **inspirowany jest historycznym projektem** – autorstwa rzeźbiarki Miley Busiek – który w latach 1986-2021 zdobił rewers monet American Gold Eagle (Amerykański Złoty Orzeł).\n",
+            "p2": ""
+          }
+        },
+        {
+          "id": 10,
+          "type": "text",
+          "values": {
+            "eyebrow": "MONETA",
+            "heading": "Czysta miedź i efektowny relief",
+            "body": "Monetę wybito w **5 uncjach** szlachetnej **miedzi próby 999**. Ciepła barwa metalu doskonale podkreślają walory projektu. Jej **duża średnica** – aż **65 mm** – z niezwykłą precyzją **eksponuje rzeźbiarską formę reliefu**: sylwetkę bielika, detale jego upierzenia, gniazdo oraz rozchodzące się promienie słońca. Naturalne właściwości miedzi sprawiają, że z upływem czasu powierzchnia może pokryć się patyną, nadając każdemu egzemplarzowi indywidualny charakter."
+          }
+        },
+        {
+          "id": 11,
+          "type": "packaging",
+          "values": {
+            "eyebrow": "Prezentacja",
+            "title": "Oprawa i ścisła limitacja",
+            "p1": "Moneta spoczywa w **eleganckim pudełku kolekcjonerskim** wraz z **certyfikatem autentyczności**. Światowy nakład ograniczono do zaledwie **2500 sztuk**. \n\nWizerunek bielika – który od 1782 roku towarzyszy historii Stanów Zjednoczonych – sprawia, że okolicznościowa emisja łączy jubileusz American Eagle z ponadczasową wymową tego charakterystycznego motywu.\n\n",
+            "p2": ""
+          }
+        }
+      ],
+      "blockIdSeq": 12
+    }
   }
 ]
